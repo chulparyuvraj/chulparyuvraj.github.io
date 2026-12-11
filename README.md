@@ -39,6 +39,7 @@ Currently working on a novel federated learning framework that addresses data he
 1.  **[Personalized Federated Learning Framework](https://github.com/chulparyuvraj)**: Tackling Non-IID challenges using PSI clustering.
 2.  **[RAG-Based Intelligent Document QA](https://github.com/chulparyuvraj/rag-document-qa)**: End-to-end pipeline with Mistral-7B and hybrid retrieval.
 3.  **[Plant Leaf Disease Detection](https://github.com/chulparyuvraj)**: GPU-accelerated CNN achieving 98% accuracy.
+4.  **[GHGuard — GitHub Token Threat Detection](https://github.com/chulparyuvraj/ghguard)**: Uses per-token history, a GRU sequence model, and Isolation Forest to surface suspicious GitHub audit-log behavior; includes a [live demo](https://huggingface.co/spaces/YuvrajChulpar/ghguard). Reported benchmark results use synthetic data and are not real-world performance claims.
 
 ---
 
