@@ -10,7 +10,7 @@ Welcome to the source code of my personal portfolio website. This site showcases
 
 I am an **ML Engineer and Researcher** pursuing my M.Tech in Computer Engineering at the **National Institute of Technology, Kurukshetra**. My primary research interests lie at the intersection of **Federated Learning (FL)**, **GPU Computing**, and **Large Language Models (LLMs)**.
 
-- 🎓 **M.Tech (Computer Engineering)** @ NIT Kurukshetra (2025–2027) | CGPA: 8.22/10.0
+- 🎓 **M.Tech (Computer Engineering)** @ NIT Kurukshetra (2025–2027) | CGPA: 8.1/10.0
 - 🎓 **B.Tech (CSE)** @ Government College of Engineering, Chh. Sambhajinagar (2020–2024) | CGPA: 8.02/10.0
 - 💼 **TPO Coordinator** @ NIT Kurukshetra, managing placement operations for 150+ students.
 
