@@ -51,4 +51,4 @@ Currently working on a novel federated learning framework that addresses data he
 
 ---
 
-*Last Updated: December 12, 2026*
+*Last Updated: December 15, 2026*
